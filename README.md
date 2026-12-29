@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gabrielhsp-sys.github.io">Portfólio</a> ·
+  <a href="https://gabrielsys.com.br/sobre/">Portfólio</a> ·
   <a href="https://www.linkedin.com/in/gabrielhsp-dev/">LinkedIn</a> ·
   <a href="mailto:gabrielhspereira36@gmail.com">E-mail</a>
 </p>
